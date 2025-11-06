@@ -1,0 +1,28 @@
+D:/Application Development/Workshop2/Task6/bin/Debug/net9.0/Task6.exe
+D:/Application Development/Workshop2/Task6/bin/Debug/net9.0/Task6.deps.json
+D:/Application Development/Workshop2/Task6/bin/Debug/net9.0/Task6.runtimeconfig.json
+D:/Application Development/Workshop2/Task6/bin/Debug/net9.0/Task6.dll
+D:/Application Development/Workshop2/Task6/bin/Debug/net9.0/Task6.pdb
+D:/Application Development/Workshop2/Task6/obj/Debug/net9.0/Task6.GeneratedMSBuildEditorConfig.editorconfig
+D:/Application Development/Workshop2/Task6/obj/Debug/net9.0/Task6.AssemblyInfoInputs.cache
+D:/Application Development/Workshop2/Task6/obj/Debug/net9.0/Task6.AssemblyInfo.cs
+D:/Application Development/Workshop2/Task6/obj/Debug/net9.0/Task6.csproj.CoreCompileInputs.cache
+D:/Application Development/Workshop2/Task6/obj/Debug/net9.0/Task6.dll
+D:/Application Development/Workshop2/Task6/obj/Debug/net9.0/refint/Task6.dll
+D:/Application Development/Workshop2/Task6/obj/Debug/net9.0/Task6.pdb
+D:/Application Development/Workshop2/Task6/obj/Debug/net9.0/Task6.genruntimeconfig.cache
+D:/Application Development/Workshop2/Task6/obj/Debug/net9.0/ref/Task6.dll
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task6/bin/Debug/net9.0/Task6
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task6/bin/Debug/net9.0/Task6.deps.json
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task6/bin/Debug/net9.0/Task6.runtimeconfig.json
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task6/bin/Debug/net9.0/Task6.dll
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task6/bin/Debug/net9.0/Task6.pdb
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task6/obj/Debug/net9.0/Task6.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task6/obj/Debug/net9.0/Task6.AssemblyInfoInputs.cache
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task6/obj/Debug/net9.0/Task6.AssemblyInfo.cs
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task6/obj/Debug/net9.0/Task6.csproj.CoreCompileInputs.cache
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task6/obj/Debug/net9.0/Task6.dll
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task6/obj/Debug/net9.0/refint/Task6.dll
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task6/obj/Debug/net9.0/Task6.pdb
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task6/obj/Debug/net9.0/Task6.genruntimeconfig.cache
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task6/obj/Debug/net9.0/ref/Task6.dll

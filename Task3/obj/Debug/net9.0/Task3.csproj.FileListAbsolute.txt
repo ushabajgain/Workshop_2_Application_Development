@@ -1,0 +1,28 @@
+D:/Application Development/Workshop2/Task3/bin/Debug/net9.0/Task3.exe
+D:/Application Development/Workshop2/Task3/bin/Debug/net9.0/Task3.deps.json
+D:/Application Development/Workshop2/Task3/bin/Debug/net9.0/Task3.runtimeconfig.json
+D:/Application Development/Workshop2/Task3/bin/Debug/net9.0/Task3.dll
+D:/Application Development/Workshop2/Task3/bin/Debug/net9.0/Task3.pdb
+D:/Application Development/Workshop2/Task3/obj/Debug/net9.0/Task3.GeneratedMSBuildEditorConfig.editorconfig
+D:/Application Development/Workshop2/Task3/obj/Debug/net9.0/Task3.AssemblyInfoInputs.cache
+D:/Application Development/Workshop2/Task3/obj/Debug/net9.0/Task3.AssemblyInfo.cs
+D:/Application Development/Workshop2/Task3/obj/Debug/net9.0/Task3.csproj.CoreCompileInputs.cache
+D:/Application Development/Workshop2/Task3/obj/Debug/net9.0/Task3.dll
+D:/Application Development/Workshop2/Task3/obj/Debug/net9.0/refint/Task3.dll
+D:/Application Development/Workshop2/Task3/obj/Debug/net9.0/Task3.pdb
+D:/Application Development/Workshop2/Task3/obj/Debug/net9.0/Task3.genruntimeconfig.cache
+D:/Application Development/Workshop2/Task3/obj/Debug/net9.0/ref/Task3.dll
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task3/bin/Debug/net9.0/Task3
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task3/bin/Debug/net9.0/Task3.deps.json
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task3/bin/Debug/net9.0/Task3.runtimeconfig.json
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task3/bin/Debug/net9.0/Task3.dll
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task3/bin/Debug/net9.0/Task3.pdb
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task3/obj/Debug/net9.0/Task3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task3/obj/Debug/net9.0/Task3.AssemblyInfoInputs.cache
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task3/obj/Debug/net9.0/Task3.AssemblyInfo.cs
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task3/obj/Debug/net9.0/Task3.csproj.CoreCompileInputs.cache
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task3/obj/Debug/net9.0/Task3.dll
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task3/obj/Debug/net9.0/refint/Task3.dll
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task3/obj/Debug/net9.0/Task3.pdb
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task3/obj/Debug/net9.0/Task3.genruntimeconfig.cache
+/Users/ushabajagai/Downloads/Workshop_2_Application_Development/Task3/obj/Debug/net9.0/ref/Task3.dll
